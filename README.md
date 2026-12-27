@@ -17,7 +17,7 @@
 ### インストール
 
 ```sh
-npm install @takumi_dev/jp-station-data
+npm install jp-station-data
 ```
 
 ### 使用例　上野駅の情報を取り出す
@@ -25,7 +25,7 @@ npm install @takumi_dev/jp-station-data
 同名の駅を区別できるよう、駅名と都道府県を指定して探します。
 
 ```ts
-import { stations } from '@takumi_dev/jp-station-data'
+import { stations } from 'jp-station-data'
 
 const list = stations()
 console.log(list.length) // => 9043
@@ -164,3 +164,7 @@ git diff -- test/snapshot.test.mjs README.md README.en.md NOTICE.md
 - [jp-station-autocomplete](https://github.com/takumi-dev/jp-station-autocomplete)　駅名や読みを入力したときに候補が表示されるか
 - [jp-station-picker](https://github.com/takumi-dev/jp-station-picker)　都道府県、事業者、路線から対象の駅を選択できるか
 - [jp-station-catchment](https://github.com/takumi-dev/jp-station-catchment)　駅の位置と地図上の区域が対応しているか
+
+## パッケージ名の変更
+
+v0.2.1 から npm の名前を `jp-station-data` に変更しました。v0.2.0 の旧スコープ付きパッケージと駅データ・公開APIは同一です。新規導入には新しい名前を使用してください。

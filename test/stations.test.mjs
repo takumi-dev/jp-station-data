@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { stations, stationData } from '@takumi_dev/jp-station-data';
+import { stations, stationData } from 'jp-station-data';
 
 test('stations caches the complete snapshot and normalizes optional fields', () => {
   const list = stations();

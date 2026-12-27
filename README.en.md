@@ -15,7 +15,7 @@ Use `railSections()` from [jp-rail-data](https://github.com/takumi-dev/jp-rail-d
 ### Installation
 
 ```sh
-npm install @takumi_dev/jp-station-data
+npm install jp-station-data
 ```
 
 ### Example · Look up Ueno Station
@@ -23,7 +23,7 @@ npm install @takumi_dev/jp-station-data
 Search by both station name and prefecture to distinguish stations that share a name.
 
 ```ts
-import { stations } from '@takumi_dev/jp-station-data'
+import { stations } from 'jp-station-data'
 
 const list = stations()
 console.log(list.length) // => 9043
@@ -159,3 +159,7 @@ If the download URL or archive layout changed, adjust the links and instructions
 - [jp-station-autocomplete](https://github.com/takumi-dev/jp-station-autocomplete) — Check suggestions for station names and readings.
 - [jp-station-picker](https://github.com/takumi-dev/jp-station-picker) — Check selection by prefecture, operator and line.
 - [jp-station-catchment](https://github.com/takumi-dev/jp-station-catchment) — Compare station locations with the areas on the map.
+
+## Package name migration
+
+From v0.2.1, the npm name is `jp-station-data`. Station data and the public API are identical to the old scoped v0.2.0 release. Use the new name for new installations.

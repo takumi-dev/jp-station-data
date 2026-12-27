@@ -1,6 +1,6 @@
 {
-  "name": "@takumi_dev/jp-station-data",
-  "version": "0.2.0",
+  "name": "jp-station-data",
+  "version": "0.2.1",
   "type": "module",
   "description": "Offline Japanese station snapshot with identifiers, spellings and lines",
   "license": "MIT",
@@ -25,5 +25,17 @@
     "data:update": "node tool/update-data.mjs",
     "test": "node --test test/*.test.mjs",
     "prepack": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/takumi-dev/jp-station-data.git"
+  },
+  "homepage": "https://github.com/takumi-dev/jp-station-data#readme",
+  "bugs": {
+    "url": "https://github.com/takumi-dev/jp-station-data/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
