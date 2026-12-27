@@ -1,6 +1,6 @@
 {
   "name": "@takumi_dev/jp-station-data",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "Offline Japanese station snapshot with identifiers, spellings and lines",
   "license": "MIT",
@@ -15,12 +15,14 @@
   },
   "files": [
     "index.js",
+    "snapshot.js",
     "index.d.ts",
     "LICENSE",
     "NOTICE.md",
-    "README.ja.md"
+    "README.en.md"
   ],
   "scripts": {
+    "data:update": "node tool/update-data.mjs",
     "test": "node --test test/*.test.mjs",
     "prepack": "npm test"
   }
